@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply antialiased text-gray-800;
+  }
+}
+
+@layer components {
+  .container-custom {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  
+  .btn-primary {
+    @apply bg-primary text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-600 transition-colors duration-200;
+  }
+}
+
+/* Custom Global Styles */
+body {
+  background-color: #FDFCFB; /* The "Luxury Paper" base */
+  color: #1A1A1A;
+  background-image: url("https://www.transparenttextures.com/patterns/natural-paper.png");
+  /* This adds a very subtle texture that makes the UI feel physical and real */
+}
